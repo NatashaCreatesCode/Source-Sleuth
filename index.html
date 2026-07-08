@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Source Sleuth</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel" aria-labelledby="game-title">
+        <header class="hero">
+          <div>
+            <p class="eyebrow">Media literacy detective game</p>
+            <h1 id="game-title">Source Sleuth</h1>
+            <p class="value-statement">
+              Practice judging online claims by comparing evidence, spotting red flags,
+              and choosing the source that deserves the most trust.
+            </p>
+          </div>
+          <div class="case-file" aria-label="Current score">
+            <span class="case-file__label">Score</span>
+            <strong id="score">0</strong>
+            <span id="progress">Case 1 of 4</span>
+          </div>
+        </header>
+
+        <section class="claim-board" aria-labelledby="claim-label">
+          <div>
+            <p id="claim-label" class="section-label">Current claim</p>
+            <h2 id="claim-text"></h2>
+          </div>
+          <p id="case-context" class="context-copy"></p>
+        </section>
+
+        <section aria-labelledby="sources-label">
+          <div class="section-heading">
+            <p id="sources-label" class="section-label">Evidence cards</p>
+            <span id="difficulty" class="pill"></span>
+          </div>
+          <div id="source-list" class="source-grid"></div>
+        </section>
+
+        <section class="decision-panel" aria-labelledby="decision-label">
+          <div>
+            <p id="decision-label" class="section-label">Your decision</p>
+            <div class="choice-group" aria-label="Claim judgment">
+              <button class="choice-button" type="button" data-judgment="supported">
+                Supported
+              </button>
+              <button class="choice-button" type="button" data-judgment="uncertain">
+                Uncertain
+              </button>
+              <button class="choice-button" type="button" data-judgment="unsupported">
+                Unsupported
+              </button>
+            </div>
+          </div>
+          <button id="submit-button" class="primary-button" type="button">
+            Submit Case
+          </button>
+        </section>
+
+        <section id="feedback" class="feedback" aria-live="polite" hidden>
+          <p id="feedback-kicker" class="section-label"></p>
+          <h3 id="feedback-title"></h3>
+          <p id="feedback-copy"></p>
+          <ul id="feedback-clues" class="clue-list"></ul>
+          <button id="next-button" class="primary-button" type="button">Next Case</button>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
