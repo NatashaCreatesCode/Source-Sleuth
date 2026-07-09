@@ -1,0 +1,17 @@
+{
+  "name": "source-sleuth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs 4173",
+    "format": "prettier --write .",
+    "lint": "prettier --check .",
+    "test": "node --test tests/static.test.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "prettier": "^3.6.0"
+  }
+}

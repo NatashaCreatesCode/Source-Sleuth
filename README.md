@@ -34,15 +34,35 @@ The game ends with a final score and a short summary of what the player practice
 
 ## Run Locally
 
-Open `index.html` in a browser.
+Because the app uses JavaScript modules, serve the folder with a local static
+server instead of opening the file directly.
 
-No install, build step, database, account, API, or hosting is required.
+```bash
+npm start
+```
+
+Then open `http://127.0.0.1:4173`.
+
+No database, account, API, or hosting is required.
+
+## Development
+
+```bash
+npm install
+npm test
+npm run test:e2e
+npm run lint
+npm run format
+```
 
 ## Project Files
 
 - `index.html` - page structure
+- `data.js` - playable cases and source data
 - `styles.css` - visual design and responsive layout
-- `script.js` - game data and interaction logic
+- `script.js` - interaction logic and rendering
+- `tests/static.test.js` - dependency-free data and markup checks
+- `tests/e2e/source-sleuth.spec.js` - Playwright game-flow smoke test
 
 ## Built For
 

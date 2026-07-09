@@ -14,8 +14,8 @@
             <p class="eyebrow">Media literacy detective game</p>
             <h1 id="game-title">Source Sleuth</h1>
             <p class="value-statement">
-              Practice judging online claims by comparing evidence, spotting red flags,
-              and choosing the source that deserves the most trust.
+              Practice judging online claims by comparing evidence, spotting red
+              flags, and choosing the source that deserves the most trust.
             </p>
           </div>
           <div class="case-file" aria-label="Current score">
@@ -38,20 +38,47 @@
             <p id="sources-label" class="section-label">Evidence cards</p>
             <span id="difficulty" class="pill"></span>
           </div>
-          <div id="source-list" class="source-grid"></div>
+          <div
+            id="source-list"
+            class="source-grid"
+            role="radiogroup"
+            aria-label="Strongest source"
+          ></div>
         </section>
 
         <section class="decision-panel" aria-labelledby="decision-label">
           <div>
             <p id="decision-label" class="section-label">Your decision</p>
-            <div class="choice-group" aria-label="Claim judgment">
-              <button class="choice-button" type="button" data-judgment="supported">
+            <div
+              class="choice-group"
+              role="radiogroup"
+              aria-label="Claim judgment"
+            >
+              <button
+                class="choice-button"
+                type="button"
+                data-judgment="supported"
+                role="radio"
+                aria-checked="false"
+              >
                 Supported
               </button>
-              <button class="choice-button" type="button" data-judgment="uncertain">
+              <button
+                class="choice-button"
+                type="button"
+                data-judgment="uncertain"
+                role="radio"
+                aria-checked="false"
+              >
                 Uncertain
               </button>
-              <button class="choice-button" type="button" data-judgment="unsupported">
+              <button
+                class="choice-button"
+                type="button"
+                data-judgment="unsupported"
+                role="radio"
+                aria-checked="false"
+              >
                 Unsupported
               </button>
             </div>
@@ -65,12 +92,32 @@
           <p id="feedback-kicker" class="section-label"></p>
           <h3 id="feedback-title"></h3>
           <p id="feedback-copy"></p>
+          <dl id="answer-summary" class="answer-summary" hidden>
+            <div>
+              <dt>Your judgment</dt>
+              <dd id="player-judgment"></dd>
+            </div>
+            <div>
+              <dt>Best judgment</dt>
+              <dd id="correct-judgment"></dd>
+            </div>
+            <div>
+              <dt>Your source</dt>
+              <dd id="player-source"></dd>
+            </div>
+            <div>
+              <dt>Strongest source</dt>
+              <dd id="strongest-source"></dd>
+            </div>
+          </dl>
           <ul id="feedback-clues" class="clue-list"></ul>
-          <button id="next-button" class="primary-button" type="button">Next Case</button>
+          <button id="next-button" class="primary-button" type="button">
+            Next Case
+          </button>
         </section>
       </section>
     </main>
 
-    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
   </body>
 </html>
